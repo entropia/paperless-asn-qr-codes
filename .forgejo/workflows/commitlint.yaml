@@ -11,7 +11,7 @@ jobs:
   commitlint-check:
     runs-on: docker
     container:
-      image: codeberg.org/margau/buildenv-commitlint:latest@sha256:657985f4ca20a39c536aad7cef5adea14df1f60f4f8784cb4896f4bff90e1604
+      image: codeberg.org/margau/buildenv-commitlint:latest@sha256:37663d3d4e26c9b6c2ad11038955e68a29d6469eb7bf7e10931860866d43e72c
 
     steps:
       - uses: https://code.forgejo.org/actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
