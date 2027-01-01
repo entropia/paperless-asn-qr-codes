@@ -1,3 +1,4 @@
+
 # git-cliff ~ configuration file
 # https://git-cliff.org/docs/configuration
 
@@ -23,7 +24,6 @@ body = """
 
 {%- if gitea -%}
 {% if gitea.contributors | filter(attribute="is_first_time", value=true) | length != 0 %}
-  {% raw %}\n{% endraw -%}
   ## New Contributors
 {%- endif %}\
 {% for contributor in gitea.contributors | filter(attribute="is_first_time", value=true) %}
@@ -38,12 +38,9 @@ body = """
     {% if previous.version %}
       **Full Changelog**: {{ self::remote_url() }}/compare/{{ previous.version }}...{{ version }}
     {% endif %}
-{% else -%}
-  {% raw %}\n{% endraw %}
 {% endif %}
 
-{%- macro remote_url() -%}
-  https://codeberg.org/entropia/paperless-asn-qr-codes
+{%- macro remote_url() -%}https://codeberg.org/entropia/paperless-asn-qr-codes
 {%- endmacro -%}
 """
 # Remove leading and trailing whitespaces from the changelog's body.
