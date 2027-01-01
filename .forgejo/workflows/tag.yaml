@@ -2,6 +2,8 @@ name: "Tag a new release based on conventional commits"
 
 on:
   workflow_dispatch:
+  schedule:
+    - cron: 42 13 * * 0
 
 enable-email-notifications: true # releasing can't be repeated easily, so send emails
 
