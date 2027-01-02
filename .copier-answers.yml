@@ -1,5 +1,5 @@
 # Changes here will be overwritten by Copier.
-_commit: 0.14.2
+_commit: 0.14.3
 _src_path: https://codeberg.org/margau/copier-python-uv.git
 autorelease_schedule: 42 13 * * 0
 code_dir: paperless_asn_qr_codes
